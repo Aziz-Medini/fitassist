@@ -1,0 +1,24 @@
+# Environnement virtuel
+venv/
+
+# Variables d'environnement (API Keys)
+.env
+
+# Base de données vectorielle locale (trop lourde pour GitHub)
+chroma_fitassist/
+faiss_fitassist/
+db/
+
+# PDFs sources (données locales)
+data/
+
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers temporaires ou logs
+install_log.txt
+scratch/
+.DS_Store
